@@ -1,6 +1,6 @@
         wget http://download.redis.io/releases/redis-stable.tar.gz
 
-	tar xzf redis-2.8.9.tar.gz
+	tar xzf redis-stable.tar.gz
 
 	cd redis-stable
 
