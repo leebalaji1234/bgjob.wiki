@@ -1,0 +1,1 @@
+[Shell command to detect file size](http://www.cyberciti.biz/faq/bash-csh-sh-check-and-file-file-size/)
